@@ -22,6 +22,7 @@ Whether your files are encoded with the oldest or the newest IonCube versions, t
 ## 🔥 Supported PHP Versions
 
 - IonCube Decoder PHP 4
+- IonCube Decoder PHP 4.1
 - IonCube Decoder PHP 4.2
 - IonCube Decoder PHP 4.3
 - IonCube Decoder PHP 4.4
@@ -76,10 +77,4 @@ Whether your files are encoded with the oldest or the newest IonCube versions, t
 If you have large files, complex encodings, or need bulk decoding, we offer **premium fast service**.
 
 ### 📬 Contact us on Telegram:
-**👉 @YourTelegramID**
-
----
-
-### ⭐ Star this repository if you found it useful!
-
-**Made with ❤️ for the PHP community**
+**👉 [@source_vault](https://t.me/source_vault)**
